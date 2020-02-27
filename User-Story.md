@@ -1,5 +1,7 @@
 [User Story](https://github.com/BarnaBiswas/CSE_327-Resources/blob/master/UserStory.docx)
 
+[Edited User Story](https://github.com/BarnaBiswas/CSE_327-Resources/blob/master/Edited_UserStory.docx)
+
 User Stories
 
 Project Type: Social Media Based Job Finding App 
@@ -58,22 +60,22 @@ Confirmation/Acceptance:
 
 
 
+
 	As a user:
 
-I want to chat with other users.
+I want to see all notifications.
 
-So that, I can massage other user and chat with them personally. 
+So that, I can find out who is commented in job related posts and I can see, who add their CV.
 
 Confirmation/Acceptance:
 
-•	Users can talk about job related issue in the message section.
+•	Users can upload their CV in the comment section of the post. 
 
-•	Users feel comfortable in the chat section because other user cannot see their massages. 
+•	Users can ask anything in the comment box and also tell their experience.
 
-•	Users can ask anything in the chat section through the direct contact. 
+•	Users will see all comments in the notification section.
 
-•	If job seeking user can’t find the phone number or email in the profile, then he/she will ask those thing in the chat section, whom they want to contact. 
-
+•	From notification section users can know, whose are write comment and add their experience in various posts. 
 
 
 
