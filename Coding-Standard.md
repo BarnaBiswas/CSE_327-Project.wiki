@@ -12,9 +12,7 @@ if(condition == a){
 
 		//write here the code for if statement
 
-}
-
-else{
+}else{
 
 		//write here the code for else statement
 
