@@ -1,6 +1,6 @@
 # **Welcome to the CSE_327-Project wiki!**
 
-### Social Media Based Job Finding App (JobFinder)
+### Social Media Based Job Finding App (WeLink)
 
 #### Submitted to Dr. Md. Musfique Anwar
 
