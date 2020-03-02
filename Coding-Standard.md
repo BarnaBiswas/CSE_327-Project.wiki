@@ -24,5 +24,5 @@ For single line comment we will use:
 	//write here the comments.
 
 For multiple line comment we will use:	
-	/*write here the comments*/
+	/*write here the comments**/
 
