@@ -1,0 +1,1 @@
+[Click here to view Database Schema](https://github.com/BarnaBiswas/CSE_327-Resources/blob/master/Database_Schema.pdf)
