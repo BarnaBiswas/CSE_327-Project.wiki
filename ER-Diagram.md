@@ -1,0 +1,1 @@
+[Click here to view ER Diagram](https://github.com/BarnaBiswas/CSE_327-Resources/blob/master/E-R%20Diagram.pdf)
