@@ -26,3 +26,11 @@ For single line comment we will use:
 For multiple line comment we will use:	
 	/* write here the comments **/
 
+•        Class Declaration in java class:
+
+First Modifier: Public
+
+Second Modifier: Private
+
+Third Modifier: Protected  
+
